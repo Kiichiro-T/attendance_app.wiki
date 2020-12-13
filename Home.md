@@ -35,6 +35,6 @@ Welcome to the attendance_app wiki!
     - 最初の入れ子になったリストアイテム
 
 タスクリスト
-- [] タスクA
+- [ ] タスクA
 - [x] タスクB
-- [] タスクC
+- [ ] タスクC
