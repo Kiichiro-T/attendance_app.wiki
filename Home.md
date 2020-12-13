@@ -15,3 +15,5 @@ Welcome to the attendance_app wiki!
 ```
 
 このサイトは[GitHub Pages](https://pages.github.com/)です。
+
+[相対リンク](app/models/event.rb)
