@@ -1,2 +1,3 @@
 * [[home]]
-* [[untitled]]
+  * [[settings]]
+    * [[options]]
