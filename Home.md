@@ -17,3 +17,16 @@ Welcome to the attendance_app wiki!
 このサイトは[GitHub Pages](https://pages.github.com/)です。
 
 [相対リンク](abc.md)
+
+リスト
+- リンゴ
+- バナナ
+- みかん
+
+1. テニス
+2. サッカー
+3. 野球
+
+1. 最初のリストアイテム
+  - 最初の入れ子になったリストアイテム
+
